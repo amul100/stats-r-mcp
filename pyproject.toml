@@ -1,0 +1,16 @@
+[project]
+name = "stats-r-mcp"
+version = "1.0.0"
+description = "MCP server providing statistics knowledge base and R library expertise for research projects"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.2.0",
+    "httpx",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+stats-r-mcp = "server:mcp.run"
